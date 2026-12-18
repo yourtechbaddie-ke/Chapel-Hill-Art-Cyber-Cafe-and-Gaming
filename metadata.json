@@ -1,0 +1,6 @@
+{
+  "name": "Chapel Hill Art Cyber Cafe & Gaming",
+  "description": "Your Digital Hub. Your Gaming Destination. Cyber services, printing, graphic design, PS5, VR, and driving simulation in Katani, Machakos, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

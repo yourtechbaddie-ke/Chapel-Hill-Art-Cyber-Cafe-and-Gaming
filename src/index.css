@@ -1,0 +1,847 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian-void: #09090B;
+  --color-gunmetal: #111216;
+  --color-forged-slate: #191B22;
+  --color-tungsten: #2A2D37;
+  --color-deep-teal: #0E5A6A;
+  --color-deep-teal-bright: #137A8C;
+  --color-ice-blue: #7DD3FC;
+  --color-frost-ice: #BAE6FD;
+  --color-titanium: #E4E4E7;
+  --color-ash-silver: #A1A1AA;
+}
+
+@property --conic-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #09090B;
+    color: #E4E4E7;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Obsidian Dark-Shaded Surfaces with Deep Teal & Ice Blue Highlights */
+.forge-hero-gradient {
+  background:
+    radial-gradient(ellipse 75% 58% at 15% 6%, rgba(14, 90, 106, 0.36), transparent 64%),
+    radial-gradient(ellipse 62% 52% at 88% 22%, rgba(125, 211, 252, 0.14), transparent 64%),
+    linear-gradient(175deg, #09090B 0%, #111216 58%, #09090B 100%);
+}
+
+.forge-section-band {
+  background: linear-gradient(180deg, rgba(17, 18, 22, 0.94) 0%, rgba(14, 90, 106, 0.14) 50%, #09090B 100%);
+}
+
+.forge-footer-gradient {
+  background: linear-gradient(180deg, #09090B 0%, #0D1418 100%);
+}
+
+.forge-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(125, 211, 252, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(125, 211, 252, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.forge-shadow {
+  box-shadow:
+    0 28px 64px -22px rgba(0, 0, 0, 0.94),
+    0 0 34px -18px rgba(125, 211, 252, 0.24),
+    inset 0 1px 0 rgba(186, 230, 253, 0.07);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Bead-blasted anodized satin obsidian surface texture */
+.obsidian-satin::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Multi-layer frosted obsidian glass */
+.glass-luxe {
+  background-color: rgba(17, 18, 22, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Machined metallic bevel highlight along top surface edge */
+.luxury-bezel {
+  position: relative;
+  box-shadow:
+    0 28px 60px -24px rgba(0, 0, 0, 0.92),
+    inset 0 1px 0 rgba(186, 230, 253, 0.16),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.75);
+}
+
+.luxury-bezel::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 12%;
+  right: 12%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(125, 211, 252, 0.52) 50%,
+    transparent
+  );
+  pointer-events: none;
+  z-index: 15;
+}
+
+/* Rotating brushed-titanium conic border aura for flagship showcase frames */
+@keyframes conicRotate {
+  to {
+    --conic-angle: 360deg;
+  }
+}
+
+.luxury-conic-frame {
+  position: relative;
+  padding: 1.5px;
+  background: conic-gradient(
+    from var(--conic-angle),
+    rgba(14, 90, 106, 0.45) 0deg,
+    rgba(125, 211, 252, 0.88) 42deg,
+    rgba(186, 230, 253, 0.95) 56deg,
+    rgba(19, 122, 140, 0.45) 95deg,
+    rgba(42, 45, 55, 0.65) 180deg,
+    rgba(125, 211, 252, 0.55) 265deg,
+    rgba(14, 90, 106, 0.45) 360deg
+  );
+  animation: conicRotate 7.5s linear infinite;
+  box-shadow:
+    0 30px 70px -20px rgba(0, 0, 0, 0.95),
+    0 0 38px -18px rgba(125, 211, 252, 0.35);
+}
+
+/* Architectural precision corner registration ticks */
+.corner-brackets {
+  position: relative;
+}
+
+.corner-brackets::before,
+.corner-brackets::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  z-index: 25;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.corner-brackets::before {
+  top: 10px;
+  left: 10px;
+  border-top: 1.5px solid rgba(125, 211, 252, 0.72);
+  border-left: 1.5px solid rgba(125, 211, 252, 0.72);
+}
+
+.corner-brackets::after {
+  bottom: 10px;
+  right: 10px;
+  border-bottom: 1.5px solid rgba(125, 211, 252, 0.72);
+  border-right: 1.5px solid rgba(125, 211, 252, 0.72);
+}
+
+.corner-brackets:hover::before {
+  transform: translate(-2px, -2px);
+}
+
+.corner-brackets:hover::after {
+  transform: translate(2px, 2px);
+}
+
+/* Chamfered tactical panel geometry */
+.chamfer-card {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 18px) 0,
+    100% 18px,
+    100% 100%,
+    18px 100%,
+    0 calc(100% - 18px)
+  );
+}
+
+.chamfer-sm {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 10px) 0,
+    100% 10px,
+    100% 100%,
+    10px 100%,
+    0 calc(100% - 10px)
+  );
+}
+
+/* =========================================================
+   KINETIC MOTION SYSTEM — GPU-Composited (transform / opacity)
+   ========================================================= */
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.988);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes forgeRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cardCascade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0) scale(0.965);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes zoomLightbox {
+  from {
+    opacity: 0;
+    transform: scale(0.93);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-130%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(230%) skewX(-18deg);
+  }
+}
+
+/* Vertical radar laser sweep across framed panels */
+@keyframes radarSweep {
+  0% {
+    transform: translateY(-110%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.9;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(340%);
+    opacity: 0;
+  }
+}
+
+/* Opposing kinetic horizontal tracks */
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marqueeReverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Visible levitating & lateral glide motions */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -11px, 0);
+  }
+}
+
+@keyframes floatDelayed {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 9px, 0);
+  }
+}
+
+@keyframes floatSideways {
+  0%, 100% {
+    transform: translate3d(-6px, 0, 0);
+  }
+  50% {
+    transform: translate3d(6px, -5px, 0);
+  }
+}
+
+/* Continuous orbital & gyroscopic rotations */
+@keyframes orbitSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes spinDiamond {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Live kinetic light streaks racing across background horizons */
+@keyframes streakHorizontal {
+  0% {
+    transform: translate3d(-35vw, 0, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  88% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(115vw, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes streakDiagonal {
+  0% {
+    transform: translate3d(-30vw, 18vh, 0) rotate(-18deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate3d(115vw, -22vh, 0) rotate(-18deg);
+    opacity: 0;
+  }
+}
+
+/* Spatial reticle / geometric particle drift orbits */
+@keyframes driftPathA {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 0.35;
+  }
+  25% {
+    transform: translate3d(90px, -45px, 0) rotate(90deg);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(160px, 20px, 0) rotate(180deg);
+    opacity: 0.6;
+  }
+  75% {
+    transform: translate3d(60px, 55px, 0) rotate(270deg);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(360deg);
+    opacity: 0.35;
+  }
+}
+
+@keyframes driftPathB {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.95);
+    opacity: 0.3;
+  }
+  33% {
+    transform: translate3d(-110px, 40px, 0) scale(1.1);
+    opacity: 0.8;
+  }
+  66% {
+    transform: translate3d(-45px, -65px, 0) scale(1.0);
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(0.95);
+    opacity: 0.3;
+  }
+}
+
+@keyframes driftPathC {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(130px, -75px, 0);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+}
+
+@keyframes glowBreath {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.88;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes eyeOpticalBreath {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.035);
+  }
+}
+
+.animate-page-enter {
+  animation: pageEnter 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-forge-rise {
+  animation: forgeRise 0.62s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-forge-rise-delayed {
+  animation: forgeRise 0.68s cubic-bezier(0.16, 1, 0.3, 1) 0.14s both;
+}
+
+.animate-card-cascade {
+  animation: cardCascade 0.52s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-zoom-lightbox {
+  animation: zoomLightbox 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-marquee {
+  animation: marqueeScroll 20s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marqueeReverse 24s linear infinite;
+}
+
+.animate-marquee:hover,
+.animate-marquee-reverse:hover {
+  animation-play-state: paused;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.8s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatDelayed 5.6s ease-in-out infinite;
+}
+
+.animate-float-sideways {
+  animation: floatSideways 6.2s ease-in-out infinite;
+}
+
+.animate-orbit-slow {
+  animation: orbitSlow 22s linear infinite;
+  transform-origin: center;
+}
+
+.animate-orbit-reverse {
+  animation: orbitReverse 15s linear infinite;
+  transform-origin: center;
+}
+
+.animate-spin-diamond {
+  animation: spinDiamond 8s linear infinite;
+}
+
+.animate-streak-x {
+  animation: streakHorizontal 5.4s cubic-bezier(0.35, 0, 0.25, 1) infinite;
+}
+
+.animate-streak-x-delayed {
+  animation: streakHorizontal 6.8s cubic-bezier(0.35, 0, 0.25, 1) 2.4s infinite;
+}
+
+.animate-streak-diagonal {
+  animation: streakDiagonal 7.6s cubic-bezier(0.35, 0, 0.25, 1) 1.2s infinite;
+}
+
+.animate-drift-a {
+  animation: driftPathA 11s ease-in-out infinite;
+}
+
+.animate-drift-b {
+  animation: driftPathB 13s ease-in-out infinite;
+}
+
+.animate-drift-c {
+  animation: driftPathC 9.5s ease-in-out infinite;
+}
+
+.animate-glow-breath {
+  animation: glowBreath 5.5s ease-in-out infinite;
+}
+
+.animate-eye-breath {
+  animation: eyeOpticalBreath 8s ease-in-out infinite;
+}
+
+.sheen-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.sheen-hover::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 48%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(186, 230, 253, 0.34),
+    transparent
+  );
+  transform: translateX(-140%) skewX(-18deg);
+  pointer-events: none;
+}
+
+.sheen-hover:hover::after {
+  animation: shimmerSweep 0.68s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Visible radar sweep overlay on tactical framed cards */
+.ice-scan-line {
+  position: relative;
+  overflow: hidden;
+}
+
+.ice-scan-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(125, 211, 252, 0.14) 85%,
+    rgba(186, 230, 253, 0.6) 100%
+  );
+  animation: radarSweep 4.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
+  z-index: 20;
+}
+
+/* Pointer spotlight surface tracking */
+.spotlight-surface {
+  position: relative;
+}
+
+.spotlight-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    380px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(125, 211, 252, 0.18),
+    rgba(14, 90, 106, 0.08) 42%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.22s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.spotlight-surface:hover::before {
+  opacity: 1;
+}
+
+/* Scroll reveal directions */
+.reveal-block {
+  opacity: 0;
+  transform: translate3d(0, 30px, 0) scale(0.975);
+  transition:
+    opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-block[data-direction="left"] {
+  transform: translate3d(-34px, 0, 0);
+}
+
+.reveal-block[data-direction="right"] {
+  transform: translate3d(34px, 0, 0);
+}
+
+.reveal-block[data-direction="zoom"] {
+  transform: scale(0.935);
+}
+
+.reveal-block.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* =========================================================
+   CURATED BACKDROP COVER & CUTE FLOATING OBJECT ANIMATIONS
+   ========================================================= */
+
+@keyframes coverCircuitPulse {
+  0%, 100% {
+    transform: scale(1.04) translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: scale(1.09) translate3d(-0.6%, -0.8%, 0);
+    opacity: 0.34;
+  }
+}
+
+@keyframes coverDriftWide {
+  0%, 100% {
+    transform: scale(1.06) translate3d(-1.2%, -0.6%, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(1.2%, 0.8%, 0);
+  }
+}
+
+@keyframes coverMoonBreath {
+  0%, 100% {
+    transform: scale(1.05) translate3d(0, 0.8%, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(0, -1%, 0);
+  }
+}
+
+@keyframes coverCelestialDrift {
+  0%, 100% {
+    transform: scale(1.06) translate3d(0.8%, -0.8%, 0);
+  }
+  50% {
+    transform: scale(1.09) translate3d(-0.9%, 0.9%, 0);
+  }
+}
+
+@keyframes coverHarmonicFloat {
+  0%, 100% {
+    transform: scale(1.04) translate3d(0, 0, 0) rotate(-0.6deg);
+  }
+  50% {
+    transform: scale(1.08) translate3d(0, -1%, 0) rotate(0.6deg);
+  }
+}
+
+@keyframes coverExplorerDrift {
+  0%, 100% {
+    transform: scale(1.06) translate3d(-0.8%, 0.8%, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(1%, -0.8%, 0);
+  }
+}
+
+@keyframes cutePetalFall {
+  0% {
+    transform: translate3d(0, -12vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(38px, 46vh, 0) rotate(165deg);
+    opacity: 0.78;
+  }
+  88% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate3d(-18px, 108vh, 0) rotate(330deg);
+    opacity: 0;
+  }
+}
+
+@keyframes cuteBobSpin {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-6deg) scale(0.96);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translate3d(10px, -18px, 0) rotate(8deg) scale(1.06);
+    opacity: 0.95;
+  }
+}
+
+@keyframes cuteTwinkle {
+  0%, 100% {
+    transform: scale(0.75) rotate(0deg);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.18) rotate(22deg);
+    opacity: 0.95;
+  }
+}
+
+@keyframes cuteRiseWisp {
+  0% {
+    transform: translate3d(0, 24px, 0) scale(0.88);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate3d(-18px, -110px, 0) scale(1.08);
+    opacity: 0;
+  }
+}
+
+@keyframes cutePlaneGlide {
+  0%, 100% {
+    transform: translate3d(-14px, 8px, 0) rotate(-4deg);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(22px, -16px, 0) rotate(5deg);
+    opacity: 0.92;
+  }
+}
+
+.animate-cover-circuit {
+  animation: coverCircuitPulse 11s ease-in-out infinite;
+}
+
+.animate-cover-drift {
+  animation: coverDriftWide 18s ease-in-out infinite;
+}
+
+.animate-cover-moon {
+  animation: coverMoonBreath 16s ease-in-out infinite;
+}
+
+.animate-cover-celestial {
+  animation: coverCelestialDrift 17s ease-in-out infinite;
+}
+
+.animate-cover-harmonic {
+  animation: coverHarmonicFloat 14s ease-in-out infinite;
+}
+
+.animate-cover-explorer {
+  animation: coverExplorerDrift 19s ease-in-out infinite;
+}
+
+.animate-cute-petal {
+  animation: cutePetalFall 13s linear infinite;
+}
+
+.animate-cute-bob {
+  animation: cuteBobSpin 6.4s ease-in-out infinite;
+}
+
+.animate-cute-twinkle {
+  animation: cuteTwinkle 4.2s ease-in-out infinite;
+}
+
+.animate-cute-wisp {
+  animation: cuteRiseWisp 8.5s ease-in-out infinite;
+}
+
+.animate-cute-glide {
+  animation: cutePlaneGlide 7.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal-block {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .luxury-conic-frame {
+    animation: none !important;
+  }
+}

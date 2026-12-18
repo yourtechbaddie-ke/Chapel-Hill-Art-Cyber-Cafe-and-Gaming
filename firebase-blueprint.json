@@ -1,0 +1,210 @@
+{
+  "entities": {
+    "Review": {
+      "title": "Review",
+      "description": "Published customer review for Chapel Hill Art Cyber Cafe & Gaming (public display fields only, zero PII).",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Reviewer display name.",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "location": {
+          "type": "string",
+          "description": "Customer area or neighborhood (e.g., Katani, Machakos).",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "service": {
+          "type": "string",
+          "description": "Specific service or gaming experience reviewed.",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "category": {
+          "type": "string",
+          "description": "Business division reviewed.",
+          "enum": [
+            "Cyber & Print",
+            "Gaming & Simulators",
+            "Creative Studio"
+          ],
+          "maxLength": 40
+        },
+        "rating": {
+          "type": "integer",
+          "description": "Star rating from 1 to 5."
+        },
+        "quote": {
+          "type": "string",
+          "description": "Written customer review feedback.",
+          "minLength": 10,
+          "maxLength": 600
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the review was published."
+        }
+      },
+      "required": [
+        "name",
+        "location",
+        "service",
+        "category",
+        "rating",
+        "quote",
+        "createdAt"
+      ]
+    },
+    "Booking": {
+      "title": "Booking",
+      "description": "Private customer service or gaming reservation record stored for Chapel Hill desk follow-up (contains PII; admin-readable only).",
+      "type": "object",
+      "properties": {
+        "bookingType": {
+          "type": "string",
+          "description": "Booking workflow source.",
+          "enum": [
+            "service",
+            "gaming"
+          ],
+          "maxLength": 20
+        },
+        "customerName": {
+          "type": "string",
+          "description": "Customer full name.",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "contactChannel": {
+          "type": "string",
+          "description": "Customer email address or phone/WhatsApp number.",
+          "minLength": 5,
+          "maxLength": 120
+        },
+        "serviceRequested": {
+          "type": "string",
+          "description": "Selected service, gaming title, or package.",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "preferredDate": {
+          "type": "string",
+          "description": "ISO date string YYYY-MM-DD.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "minLength": 10,
+          "maxLength": 10
+        },
+        "sessionDetails": {
+          "type": "string",
+          "description": "Optional session type, duration, or time slot.",
+          "maxLength": 140
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional booking notes.",
+          "maxLength": 500
+        },
+        "status": {
+          "type": "string",
+          "description": "Reservation status.",
+          "enum": [
+            "pending",
+            "confirmed",
+            "completed",
+            "cancelled"
+          ],
+          "maxLength": 20
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the booking was recorded."
+        }
+      },
+      "required": [
+        "bookingType",
+        "customerName",
+        "contactChannel",
+        "serviceRequested",
+        "preferredDate",
+        "status",
+        "createdAt"
+      ]
+    },
+    "TournamentRegistration": {
+      "title": "TournamentRegistration",
+      "description": "Public player or squad sign-up for Chapel Hill gaming tournaments (public display fields only, zero PII).",
+      "type": "object",
+      "properties": {
+        "tournamentId": {
+          "type": "string",
+          "description": "Identifier of the tournament entered.",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "minLength": 2,
+          "maxLength": 64
+        },
+        "tournamentTitle": {
+          "type": "string",
+          "description": "Display name of the tournament.",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "playerName": {
+          "type": "string",
+          "description": "Competitor display name.",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "gamertag": {
+          "type": "string",
+          "description": "Player handle or team name.",
+          "minLength": 2,
+          "maxLength": 40
+        },
+        "area": {
+          "type": "string",
+          "description": "Neighborhood or town (e.g., Katani, Machakos).",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of sign-up."
+        }
+      },
+      "required": [
+        "tournamentId",
+        "tournamentTitle",
+        "playerName",
+        "gamertag",
+        "area",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/reviews/{reviewId}": {
+      "schema": {
+        "$ref": "#/entities/Review"
+      },
+      "description": "Collection of published public customer reviews displayed on the Reviews page and Home testimonials."
+    },
+    "/bookings/{bookingId}": {
+      "schema": {
+        "$ref": "#/entities/Booking"
+      },
+      "description": "Private customer bookings for cyber, print, design, and gaming sessions. Create-only by visitors; read/update/delete restricted to verified shop admin."
+    },
+    "/tournament_registrations/{registrationId}": {
+      "schema": {
+        "$ref": "#/entities/TournamentRegistration"
+      },
+      "description": "Public competitor roster for Katani gaming tournaments (zero PII)."
+    }
+  }
+}

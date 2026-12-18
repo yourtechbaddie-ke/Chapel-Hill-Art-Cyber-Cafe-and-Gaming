@@ -1,0 +1,1087 @@
+# CHAPEL HILL ART CYBER CAFE & GAMING
+## COMPLETE WEBSITE DESIGN, DEVELOPMENT & BRAND IDENTITY PROMPT
+
+Act as an award-winning creative director, senior full-stack engineer, brand identity designer, UI/UX specialist, and digital product architect.
+
+Your task is to design and develop a complete, visually exceptional, responsive, production-ready website for:
+
+**CHAPEL HILL ART CYBER CAFE & GAMING**
+
+This is a real business website. It must be designed to attract customers, communicate the full range of services, showcase the gaming experiences, generate WhatsApp inquiries, and establish a memorable digital brand.
+
+Do not produce a generic cyber café template, an ordinary gaming website, or a simple landing page.
+
+The goal is to create a bespoke digital experience that combines contemporary creative culture, sophisticated technology, professional cyber services, and immersive gaming.
+
+The website must be visually distinctive, commercially useful, easy to navigate, and fully functional.
+
+---
+
+# PART 1: VERIFIED BUSINESS INFORMATION
+
+Use the following actual business information throughout the website.
+
+**Business name:**
+Chapel Hill Art Cyber Cafe & Gaming
+
+**Physical address:**
+Tani Park, Shop No. 1, Katani, Machakos, Kenya.
+
+**Country:**
+Kenya.
+
+**WhatsApp / Phone:**
++2540114423258
+
+**WhatsApp click-to-chat URL:**
+https://wa.me/2540114423258
+
+**Email:**
+Not yet provided. Do not invent or display a fake email address.
+
+**Operating hours:**
+
+- Monday: 9:00 AM – 8:00 PM
+- Tuesday: 9:00 AM – 8:00 PM
+- Wednesday: 9:00 AM – 8:00 PM
+- Thursday: 9:00 AM – 8:00 PM
+- Friday: 9:00 AM – 8:00 PM
+- Saturday: 9:00 AM – 8:00 PM
+- Sunday: 2:00 PM – 8:00 PM
+
+**Timezone:** Africa/Nairobi (EAT, UTC+3).
+
+**Primary business categories:**
+- Cyber café.
+- Gaming lounge.
+- Digital services.
+- Printing and document services.
+- Graphic design and creative services.
+- Computer and internet services.
+
+**Brand tagline:**
+
+"Your Digital Hub. Your Gaming Destination."
+
+Alternative campaign headline:
+
+"Where Technology Meets Imagination."
+
+Do not invent the company's history, awards, customer statistics, certifications, prices, social media accounts, or additional contact information.
+
+All business information must be editable from a centralized configuration file.
+
+---
+
+# PART 2: BRAND IDENTITY — CYBER-NOIR LUXURY
+
+This is the most important creative requirement.
+
+Develop an original visual identity for Chapel Hill Art Cyber Cafe & Gaming around a distinctive design direction called:
+
+**CYBER-NOIR LUXURY**
+
+The brand should combine:
+- Contemporary art direction.
+- Digital culture.
+- Sophisticated technology.
+- Gaming culture.
+- Creative experimentation.
+- Editorial design.
+- Premium visual presentation.
+
+The website should feel like an independent creative technology brand with its own personality, not an ordinary internet café.
+
+## OFFICIAL COLOUR PALETTE
+
+Use these exact colours as the foundation of the brand.
+
+| Colour | HEX | Role |
+|---|---|---|
+| Deep Petrol Teal | #064E50 | Signature brand colour |
+| Royal Violet | #7655A6 | Creative accent |
+| Midnight Black | #090D16 | Primary background |
+| Icy Blue | #BBDCEB | Contrast and highlights |
+| Mist Silver | #D9E0E5 | Secondary typography |
+| Secondary Teal | #247A78 | Supporting accent |
+
+### Colour hierarchy
+
+1. Midnight Black should establish the primary visual foundation.
+2. Deep Petrol Teal should be the signature colour and appear consistently throughout the brand experience.
+3. Royal Violet should add depth, personality, and creative contrast.
+4. Icy Blue should create visual clarity and highlight important interactions.
+5. Mist Silver should support typography and secondary information.
+6. Secondary Teal should be used for hover states, subtle accents, and supporting components.
+
+Deep petrol teal must remain recognizable. Do not reduce it to a minor decorative colour.
+
+### IMPORTANT COLOUR RESTRICTIONS
+
+Avoid:
+- Generic black-and-red gaming aesthetics.
+- Conventional purple-and-blue neon gradients.
+- Excessive RGB lighting effects.
+- Glowing borders around every component.
+- Oversaturated cyberpunk aesthetics.
+- Generic gaming stock website designs.
+- Repetitive gradients.
+- Excessive glassmorphism.
+
+Do not use the colours randomly. Establish a coherent design system with consistent colour assignments.
+
+The final result should feel sophisticated, experimental, artistic, and contemporary.
+
+## TYPOGRAPHY
+
+Use an intentional typography system.
+
+Consider:
+- Space Grotesk for contemporary interface typography.
+- Sora for bold technology-oriented headings.
+- Manrope for clean body text.
+- An expressive editorial display font for selected hero headlines.
+
+You may select a better combination if it produces a more distinctive identity.
+
+Use:
+- Strong typographic hierarchy.
+- Large editorial headlines.
+- Carefully controlled letter spacing.
+- Readable body typography.
+- Distinctive section titles.
+
+Avoid using too many font families.
+
+## GRAPHIC LANGUAGE
+
+Introduce a consistent visual language using:
+- Abstract geometric forms.
+- Subtle grain and texture.
+- Editorial image compositions.
+- Carefully layered elements.
+- Sculptural digital details.
+- Sophisticated image masks.
+- Fine lines and structured grids.
+- Occasional experimental graphic compositions.
+
+Keep the design intentional. Decorative elements must never interfere with usability.
+
+---
+
+# PART 3: IMAGE AND PHOTOGRAPHY DIRECTION
+
+I will provide actual photographs of Chapel Hill Art Cyber Cafe & Gaming.
+
+These photographs are the primary visual assets.
+
+IMPORTANT:
+
+1. Use the photographs I upload.
+2. Do not replace actual business photographs with unrelated stock imagery.
+3. Do not generate artificial representations of the actual business, its premises, or equipment.
+4. Do not artificially recolour the photographs to match the brand palette.
+5. Preserve the authenticity of the photographs.
+6. Apply tasteful cropping, composition, and responsive image sizing.
+7. Use appropriate photographs in the relevant website sections.
+8. Avoid repeating the same image unnecessarily.
+9. Implement a functional image lightbox in the gallery.
+10. If an image is not supplied for a particular section, use a clearly identifiable replaceable placeholder.
+
+The imagery should be presented like an art-directed editorial campaign.
+
+Use large photographic compositions, carefully balanced layouts, and beautiful image transitions.
+
+Gaming photographs should communicate excitement and immersion without relying on artificial neon effects.
+
+Cyber service photographs should feel professional and authentic.
+
+---
+
+# PART 4: WEBSITE ARCHITECTURE
+
+Create a complete website with the following pages or clearly separated sections.
+
+1. Home
+2. About Us
+3. Cyber Services
+4. Gaming Experiences
+5. Creative & Design Services
+6. Pricing
+7. Gallery
+8. Contact
+
+Create a responsive navigation system with:
+
+- Home
+- About
+- Cyber Services
+- Gaming
+- Creative Services
+- Pricing
+- Gallery
+- Contact
+
+The navigation should be elegant, clear, sticky where appropriate, and fully responsive.
+
+On smaller screens, use a beautifully designed mobile navigation menu.
+
+Do not overcrowd the navigation.
+
+---
+
+# PART 5: HOMEPAGE DESIGN
+
+The homepage must immediately establish the Chapel Hill brand.
+
+## Hero section
+
+Create an extraordinary hero section using the actual business photography.
+
+Suggested headline:
+
+"YOUR WORLD. YOUR WAY. YOUR DIGITAL PLAYGROUND."
+
+Supporting text:
+
+"From everyday digital solutions and creative services to immersive gaming experiences, Chapel Hill brings technology, creativity, and entertainment together under one roof."
+
+Include three prominent calls to action:
+
+1. Explore Gaming.
+2. Discover Our Services.
+3. Chat With Us.
+
+The hero should feature:
+- Beautiful photography.
+- Large editorial typography.
+- Strong petrol teal branding.
+- Sophisticated image composition.
+- Subtle animations.
+- Carefully controlled contrast.
+
+Do not use generic gaming dashboard layouts.
+
+## Homepage service introduction
+
+Create an attractive introduction to the three main business offerings:
+
+**CYBER SERVICES**
+
+Professional digital assistance, computer access, printing, document preparation, and online services.
+
+**GAMING EXPERIENCES**
+
+PS5, GTA V, Call of Duty, driving simulation, Virtual Reality, and multiplayer entertainment.
+
+**CREATIVE SERVICES**
+
+Graphic design, branding, business cards, posters, flyers, and digital promotional materials.
+
+Each category should have a distinct visual identity while remaining consistent with the overall brand.
+
+## Featured gaming section
+
+Create an immersive gaming showcase with a prominent headline:
+
+"THE GAME STARTS HERE."
+
+Showcase:
+- PlayStation 5.
+- GTA V.
+- Call of Duty.
+- Car Driving Simulation.
+- Virtual Reality.
+
+Include a clear link to the full gaming section.
+
+## Additional homepage sections
+
+Include:
+- Why Choose Chapel Hill.
+- Featured services.
+- Gaming highlights.
+- Creative services showcase.
+- A short gallery preview.
+- Location and operating hours.
+- WhatsApp call to action.
+- Professional footer.
+
+Do not invent testimonials or customer reviews. If testimonials are not supplied, omit the section or provide a clearly labelled placeholder for future real reviews.
+
+---
+
+# PART 6: COMPLETE CYBER SERVICES CATALOGUE
+
+Every service below must be included.
+
+Organize the catalogue into attractive, easily navigable categories.
+
+Do not silently remove, merge away, or replace any of the listed services.
+
+Every service should have:
+- A clear name.
+- A concise, professional description.
+- An appropriate Lucide icon.
+- A contextual WhatsApp inquiry action.
+
+## CATEGORY 1: COMPUTER AND INTERNET SERVICES
+
+Include:
+
+1. Computer access.
+2. Internet browsing.
+3. Typing services.
+4. Document preparation.
+5. CV and résumé creation.
+6. Professional document formatting.
+7. Online research.
+8. Email setup and configuration.
+9. Document downloading.
+10. Document uploading.
+11. PowerPoint presentations.
+12. PDF and Word document conversion.
+13. Email and account recovery assistance.
+14. Spreadsheet preparation.
+
+## CATEGORY 2: PRINTING AND DOCUMENT SERVICES
+
+Include:
+
+1. Black-and-white printing.
+2. Colour printing.
+3. Photocopying.
+4. Document scanning.
+5. Document binding.
+6. Lamination.
+7. Passport photo preparation.
+
+## CATEGORY 3: ONLINE GOVERNMENT AND APPLICATION SERVICES
+
+Include:
+
+1. eCitizen assistance.
+2. KRA services and tax-related assistance.
+3. HELB application assistance.
+4. SHA registration assistance.
+5. Online job applications.
+6. School applications.
+7. University applications.
+8. Online registrations.
+9. General online form-filling assistance.
+
+IMPORTANT:
+Present these as independent cyber assistance services.
+
+Do not imply that Chapel Hill is officially affiliated with KRA, eCitizen, HELB, SHA, or any government institution.
+
+Do not guarantee application approval, account recovery, or other outcomes.
+
+Protect customers' passwords, personal data, and confidential documents. Do not request or store sensitive credentials unnecessarily.
+
+## CATEGORY 4: GRAPHIC DESIGN AND CREATIVE SERVICES
+
+Include:
+
+1. Graphic design.
+2. Business card design.
+3. Poster design.
+4. Flyer design.
+5. Branding and visual identity.
+6. Basic logo design.
+7. Digital promotional materials.
+
+Present these services attractively with a more expressive visual treatment.
+
+This section should feel like a small creative design studio within the business.
+
+Use appropriate graphic compositions, typography, and visual examples.
+
+Do not fabricate real client projects or portfolio work.
+
+## CATEGORY 5: TECHNICAL SUPPORT AND DIGITAL ASSISTANCE
+
+Include:
+
+1. Software installation.
+2. Computer troubleshooting.
+3. Basic computer training.
+4. Digital file management.
+5. Email configuration.
+6. Email and account recovery assistance.
+7. Online shopping assistance.
+
+Every service should have its own concise description and inquiry action.
+
+Avoid making unsupported claims about guaranteed repairs or recoveries.
+
+---
+
+# PART 7: GAMING EXPERIENCES
+
+This section is one of the business's main competitive advantages.
+
+It should be visually distinctive, exciting, and memorable.
+
+Create a dedicated Gaming Experiences page or section with an immersive editorial layout.
+
+Headline:
+
+"STEP INTO THE EXPERIENCE."
+
+Supporting text:
+
+"From console battles to immersive simulations, discover a different way to play at Chapel Hill."
+
+## GAMING FEATURE 1: PLAYSTATION 5
+
+Showcase PlayStation 5 gaming.
+
+Description:
+
+"Experience next-generation console gaming, exciting adventures, and multiplayer entertainment."
+
+Include:
+- Actual PS5 photographs.
+- Attractive gaming imagery.
+- Inquiry button.
+- Availability inquiry.
+
+## GAMING FEATURE 2: GRAND THEFT AUTO V
+
+Description:
+
+"Explore an expansive open world, take on exciting missions, and experience the freedom of GTA V."
+
+Include:
+- Actual GTA V gaming photographs where available.
+- Distinctive presentation.
+- Inquiry button.
+
+## GAMING FEATURE 3: CALL OF DUTY
+
+Description:
+
+"Get into the action with competitive gameplay, intense missions, and exciting multiplayer experiences."
+
+Include:
+- Appropriate imagery.
+- Inquiry button.
+- Multiplayer inquiry option.
+
+## GAMING FEATURE 4: CAR DRIVING SIMULATION
+
+Description:
+
+"Experience the excitement of virtual driving through immersive racing and driving simulations."
+
+Where actual equipment supports it, showcase:
+- Steering wheel.
+- Pedals.
+- Gaming display.
+- Simulation setup.
+
+Do not claim specific simulator equipment or features unless visible or confirmed.
+
+Include an inquiry button.
+
+## GAMING FEATURE 5: VIRTUAL REALITY
+
+Description:
+
+"Step beyond the screen and explore immersive virtual environments through interactive VR experiences."
+
+Showcase:
+- Actual VR equipment.
+- Immersive gameplay photographs.
+- Inquiry button.
+
+Do not invent headset models or technical specifications.
+
+---
+
+# PART 8: GAMING PACKAGES AND SOCIAL EXPERIENCES
+
+Create a separate section titled:
+
+"MORE THAN A GAME. IT'S AN EXPERIENCE."
+
+Include all the following offerings:
+
+1. Multiplayer gaming sessions.
+2. Gaming competitions.
+3. Gaming tournaments.
+4. Hourly gaming packages.
+5. Group gaming sessions.
+6. Gaming challenges.
+7. Custom gaming packages.
+
+### Gaming competitions and tournaments
+
+Create a visually interesting area for gaming events.
+
+Allow future updates to include:
+- Event name.
+- Game.
+- Date.
+- Registration information.
+- Participation details.
+- Event photographs.
+
+Do not invent currently scheduled competitions, prizes, registration fees, or events.
+
+### Gaming packages
+
+Create editable package cards.
+
+Allow the business owner to configure:
+- Package name.
+- Gaming experience.
+- Duration.
+- Price.
+- Number of participants.
+- Package description.
+
+Do not invent package prices or claim discounts that have not been confirmed.
+
+---
+
+# PART 9: GAMING INQUIRY AND BOOKING EXPERIENCE
+
+Create an elegant gaming inquiry form.
+
+Customers should be able to select:
+
+1. Preferred gaming experience:
+   - PS5.
+   - GTA V.
+   - Call of Duty.
+   - Car Driving Simulation.
+   - Virtual Reality.
+   - Multiplayer session.
+   - Gaming tournament.
+   - Other.
+
+2. Session type:
+   - Individual.
+   - Multiplayer.
+   - Group.
+
+3. Preferred duration:
+   - 30 minutes.
+   - 1 hour.
+   - 2 hours.
+   - Custom duration.
+
+4. Preferred date.
+
+5. Preferred time.
+
+6. Additional requests.
+
+7. Customer name and phone number.
+
+When submitted, prepare a contextual WhatsApp message containing the selected information.
+
+Use the configured WhatsApp number.
+
+IMPORTANT:
+This is an inquiry and booking request, not an automatic confirmed reservation.
+
+Display a clear message explaining that the business must confirm availability and pricing through WhatsApp.
+
+Validate the form before generating the message.
+
+---
+
+# PART 10: CREATIVE SERVICES SHOWCASE
+
+Develop a dedicated Creative Services page or section.
+
+The business offers:
+- Graphic design.
+- Business card design.
+- Poster design.
+- Flyer design.
+- Branding and visual identity.
+- Basic logo design.
+- Digital promotional materials.
+
+Give this section a distinct editorial personality.
+
+It should feel like a contemporary creative studio.
+
+Use:
+- Expressive typography.
+- Strong visual hierarchy.
+- Attractive mockup-style presentations where appropriate.
+- Carefully composed graphic layouts.
+- Subtle motion.
+- Appropriate image placeholders for actual work samples.
+
+Do not present AI-generated examples as actual customer projects.
+
+Include a WhatsApp inquiry button with a prefilled message about creative design services.
+
+---
+
+# PART 11: PRICING PAGE
+
+Create a dedicated pricing page or section.
+
+Do not invent business prices.
+
+Create an editable pricing configuration for:
+
+### Cyber services
+- Computer access.
+- Printing.
+- Photocopying.
+- Scanning.
+- Binding.
+- Lamination.
+- Document preparation.
+- CV creation.
+- Graphic design.
+- Other digital services.
+
+### Gaming services
+- PS5.
+- GTA V.
+- Call of Duty.
+- Driving simulation.
+- VR.
+- Multiplayer sessions.
+- Hourly packages.
+- Group packages.
+
+Allow the business owner to enter prices in Kenyan Shillings (KSh).
+
+Use clearly identifiable placeholders until actual prices are provided.
+
+Create a contextual "Ask for Pricing" button for every category.
+
+All pricing must be editable from a centralized data file.
+
+Do not display fabricated discounts, promotions, or package savings.
+
+---
+
+# PART 12: GALLERY
+
+Create a visually outstanding gallery.
+
+Use the actual photographs I upload.
+
+Organize the gallery into categories:
+
+1. Cyber Café.
+2. Gaming Stations.
+3. PS5 Gaming.
+4. Driving Simulation.
+5. Virtual Reality.
+6. Creative Services.
+7. Business Environment.
+
+Gallery requirements:
+
+- Responsive image grid.
+- Attractive image compositions.
+- Smooth hover effects.
+- Functional lightbox.
+- Image navigation.
+- Proper mobile presentation.
+- Lazy loading.
+- Appropriate image descriptions.
+- No broken image paths.
+
+Do not use one photograph repeatedly to fill the gallery.
+
+If a category has no photographs, show a tasteful placeholder or omit that category until images are provided.
+
+---
+
+# PART 13: ABOUT US
+
+Create an engaging About Us page.
+
+Suggested introduction:
+
+"At Chapel Hill Art Cyber Cafe & Gaming, we bring digital convenience, creative expression, and gaming entertainment together in one destination.
+
+Whether you need assistance with everyday digital tasks, professional document services, creative design, or an exciting gaming experience, we provide a welcoming space where technology meets possibility."
+
+Include sections covering:
+
+- Who We Are.
+- What We Offer.
+- Our Approach to Customer Service.
+- Our Commitment to Digital Convenience.
+- Gaming and Entertainment.
+- Creative Services.
+
+Keep the language authentic and approachable.
+
+Do not invent the company's founding date, founder biography, staff profiles, or history.
+
+---
+
+# PART 14: CONTACT AND LOCATION
+
+Create a complete contact page.
+
+Display the following verified information:
+
+**Chapel Hill Art Cyber Cafe & Gaming**
+
+Tani Park, Shop No. 1,
+Katani, Machakos,
+Kenya.
+
+**WhatsApp / Phone:**
++2540114423258
+
+**Operating Hours:**
+
+Monday–Saturday: 9:00 AM–8:00 PM.
+
+Sunday: 2:00 PM–8:00 PM.
+
+Email: Do not display an email address until one is provided.
+
+## WhatsApp integration
+
+Create a prominent WhatsApp button.
+
+Use:
+
+https://wa.me/2540114423258
+
+Include contextual WhatsApp buttons throughout the website.
+
+Example messages:
+
+General inquiry:
+"Hello Chapel Hill! I would like to learn more about your services."
+
+Cyber services:
+"Hello Chapel Hill! I would like to inquire about your cyber services."
+
+Printing:
+"Hello Chapel Hill! I would like to inquire about your printing and document services."
+
+Graphic design:
+"Hello Chapel Hill! I am interested in your graphic design and branding services."
+
+PS5:
+"Hello Chapel Hill! I would like to inquire about PS5 gaming availability and rates."
+
+GTA V:
+"Hello Chapel Hill! I would like to inquire about playing GTA V."
+
+Call of Duty:
+"Hello Chapel Hill! I would like to inquire about Call of Duty gaming."
+
+Driving simulation:
+"Hello Chapel Hill! I would like to inquire about your car driving simulation."
+
+VR:
+"Hello Chapel Hill! I would like to inquire about your Virtual Reality gaming experience."
+
+Gaming tournaments:
+"Hello Chapel Hill! I would like to know about your gaming competitions and tournaments."
+
+## Location integration
+
+Display the actual address.
+
+Add a Google Maps location section.
+
+Use this search location as an initial map link:
+
+Tani Park, Shop No. 1, Katani, Machakos, Kenya.
+
+Use a Google Maps search URL or embed based on this address.
+
+Do not invent exact GPS coordinates or claim that the business's map pin has been verified.
+
+---
+
+# PART 15: OPERATING HOURS COMPONENT
+
+Create an elegant business hours component.
+
+Show the complete schedule.
+
+If implementing an open/closed indicator, calculate the current status using the Africa/Nairobi timezone.
+
+The status should correctly account for:
+- Monday through Saturday: 9 AM–8 PM.
+- Sunday: 2 PM–8 PM.
+
+Do not display an incorrect open status outside these hours.
+
+Ensure the schedule is editable from the central configuration.
+
+---
+
+# PART 16: FUNCTIONALITY AND CUSTOMER EXPERIENCE
+
+The website must be genuinely functional.
+
+Implement:
+
+1. Fully working navigation.
+2. Responsive mobile menu.
+3. Working WhatsApp links.
+4. Contextual prefilled WhatsApp messages.
+5. Click-to-call phone functionality.
+6. Working gaming inquiry form.
+7. Working service inquiry actions.
+8. Functional gallery lightbox.
+9. Image navigation.
+10. Editable service catalogue.
+11. Editable gaming experiences.
+12. Editable pricing data.
+13. Editable business details.
+14. Functional location link.
+15. Working page and section navigation.
+16. Proper form validation.
+17. Accessible interactive elements.
+18. Smooth but restrained transitions.
+19. Loading and error states where necessary.
+20. Back-to-top functionality where appropriate.
+
+Do not create buttons that look functional but have no action.
+
+Do not claim that inquiries have been delivered or bookings confirmed unless the relevant operation actually succeeds.
+
+---
+
+# PART 17: DESIGN AND USER EXPERIENCE REQUIREMENTS
+
+The website must work beautifully on:
+
+- Mobile phones.
+- Tablets.
+- Laptops.
+- Desktop monitors.
+
+Prioritize mobile-first design because many customers will access the website from smartphones.
+
+Implement:
+
+- Responsive layouts.
+- Consistent spacing.
+- Accessible colour contrast.
+- Clear typography.
+- Intuitive navigation.
+- Proper image proportions.
+- Readable descriptions.
+- Well-designed service cards.
+- Appropriate button sizes.
+- Touch-friendly interactions.
+- Keyboard accessibility.
+- Semantic HTML.
+- Meaningful image alt text.
+
+Do not sacrifice usability for artistic presentation.
+
+The website should remain easy to use for someone who simply wants to print a document, as well as someone looking to book a gaming session.
+
+---
+
+# PART 18: SEO AND LOCAL DISCOVERABILITY
+
+Optimize the website for local search in Katani and Machakos.
+
+Use relevant search terms naturally, including:
+
+- Chapel Hill Art Cyber Cafe & Gaming.
+- Cyber café in Katani.
+- Cyber services in Katani.
+- Cyber café in Machakos.
+- Gaming lounge in Katani.
+- PS5 gaming in Machakos.
+- Printing services in Katani.
+- Photocopying services in Katani.
+- Graphic design in Machakos.
+- VR gaming in Machakos.
+- Driving simulation in Machakos.
+
+Implement:
+
+- Unique page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Descriptive image alt text.
+- Canonical URLs once the domain is known.
+- Sitemap.
+- Robots.txt.
+- Appropriate local business structured data.
+- Consistent business name, address, and telephone information.
+
+Do not invent a website domain, business social media URLs, or a Google Business Profile URL.
+
+Use accurate structured data and avoid adding unsupported ratings or reviews.
+
+---
+
+# PART 19: TECHNICAL ARCHITECTURE
+
+Use a modern, maintainable development architecture.
+
+Preferred stack:
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Lucide icons.
+- Reusable component architecture.
+
+If the existing project already has a suitable framework and dependencies, inspect and preserve its architecture rather than unnecessarily rebuilding everything.
+
+## Suggested component structure
+
+- Header.
+- Navigation.
+- Hero.
+- AboutSection.
+- ServicesSection.
+- ServiceCategory.
+- ServiceCard.
+- GamingShowcase.
+- GamingExperienceCard.
+- GamingBookingForm.
+- CreativeServicesSection.
+- PricingSection.
+- Gallery.
+- GalleryLightbox.
+- OperatingHours.
+- ContactSection.
+- WhatsAppButton.
+- Footer.
+
+## Suggested centralized configuration
+
+Create a single business configuration file containing:
+
+- Business name.
+- Physical address.
+- Country.
+- WhatsApp number.
+- Operating hours.
+- Timezone.
+- Brand colours.
+- Tagline.
+- Service categories.
+- Gaming categories.
+- Pricing information.
+- Gallery assets.
+
+Avoid hardcoding the same information across multiple components.
+
+## Performance requirements
+
+- Optimize images.
+- Use lazy loading.
+- Avoid unnecessary dependencies.
+- Minimize layout shifts.
+- Use efficient components.
+- Ensure fast loading.
+- Avoid unnecessary animation libraries.
+- Implement proper error handling.
+
+## Security requirements
+
+- Validate all form input.
+- Do not expose private API keys.
+- Do not collect customer passwords.
+- Do not store confidential customer documents without a legitimate configured reason.
+- Avoid unsafe HTML rendering.
+- Protect any backend endpoints if introduced.
+
+No paid services should be introduced without explaining their purpose and cost.
+
+---
+
+# PART 20: FINAL QUALITY ASSURANCE
+
+Before declaring the project complete, perform a full implementation and testing process.
+
+### Design verification
+
+- Confirm that deep petrol teal is clearly recognizable.
+- Confirm that midnight black provides the primary foundation.
+- Confirm that violet and icy blue are used intentionally.
+- Confirm that the website does not resemble a generic neon gaming template.
+- Confirm that actual business photographs are used appropriately.
+- Confirm that the visual identity remains consistent across every section.
+
+### Content verification
+
+- Confirm that every cyber service is included.
+- Confirm that all five gaming experiences are included.
+- Confirm that all gaming packages and social experiences are included.
+- Confirm that creative services are represented.
+- Confirm that actual business information is accurate.
+- Confirm that no invented prices, reviews, contact details, or business claims appear.
+
+### Functional verification
+
+- Test every navigation link.
+- Test every WhatsApp button.
+- Verify the WhatsApp phone number.
+- Test contextual prefilled messages.
+- Test the gaming inquiry form.
+- Test gallery functionality.
+- Test the mobile navigation.
+- Verify all contact details.
+- Verify operating hours.
+- Test all forms and validation.
+
+### Technical verification
+
+- Run the production build.
+- Run TypeScript checks.
+- Resolve all build errors.
+- Resolve broken imports.
+- Resolve missing assets.
+- Check responsive layouts.
+- Check accessibility.
+- Check browser console errors.
+- Verify that the deployed website works correctly.
+
+Do not report a feature as working unless it has actually been implemented and tested.
+
+---
+
+# FINAL CREATIVE INSTRUCTION
+
+Do not rush into producing a generic website.
+
+Think like a creative director designing a digital flagship for an independent technology and gaming brand.
+
+The finished website should communicate three distinct but connected identities:
+
+**THE CYBER CAFÉ:** Professional, accessible, reliable and convenient.
+
+**THE GAMING LOUNGE:** Immersive, entertaining, competitive and exciting.
+
+**THE CREATIVE STUDIO:** Artistic, expressive, contemporary and imaginative.
+
+Unite these identities through the Cyber-Noir Luxury design system.
+
+Use deep petrol teal as the signature brand colour.
+
+Use midnight black as the visual foundation.
+
+Use royal violet and icy blue as carefully controlled supporting colours.
+
+Let the real photographs tell the story.
+
+Use typography, composition, graphic design, and interaction to make the website memorable.
+
+The result must be a fully developed, polished, responsive and commercially useful website for Chapel Hill Art Cyber Cafe & Gaming.
+
+**The final objective: Build a brand experience, not just a website.**
