@@ -1,7 +1,20 @@
 import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 import { doc, getDocFromServer, getFirestore } from 'firebase/firestore';
-import firebaseConfig from '../firebase-applet-config.json';
+import firebaseAppletConfig from '../firebase-applet-config.json';
+
+const firebaseApiKey = import.meta.env.VITE_FIREBASE_API_KEY;
+
+if (!firebaseApiKey) {
+  throw new Error(
+    'Missing VITE_FIREBASE_API_KEY. Add the Firebase Web API key to the deployment environment or AI Studio Secrets panel.'
+  );
+}
+
+const firebaseConfig = {
+  ...firebaseAppletConfig,
+  apiKey: firebaseApiKey,
+};
 
 const app = initializeApp(firebaseConfig);
 
