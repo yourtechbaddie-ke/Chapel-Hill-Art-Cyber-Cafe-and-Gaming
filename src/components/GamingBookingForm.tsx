@@ -310,7 +310,7 @@ export const GamingBookingForm: React.FC<GamingBookingFormProps> = ({
               htmlFor="preferred-time"
               className="block text-xs font-semibold text-[#E4E4E7] mb-2"
             >
-              Preferred Time (Mon–Sat 9–8, Sun 2–8)
+              Preferred Time (Mon–Sat 8–8, Sun 2–8)
             </label>
             <input
               id="preferred-time"

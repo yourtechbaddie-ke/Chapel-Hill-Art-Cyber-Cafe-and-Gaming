@@ -90,7 +90,8 @@ export const Gallery: React.FC = () => {
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-5"
         >
           {visibleItems.map((item, idx) => {
-            const isFeatured = idx % 7 === 0;
+            const isDeskPortrait = item.id === 'gal-desk-noir';
+            const isFeatured = !isDeskPortrait && idx % 7 === 0;
             const isCodOrGta =
               item.id === 'gal-cod-mw' ||
               item.id === 'gal-gta-v-trio' ||
@@ -111,14 +112,20 @@ export const Gallery: React.FC = () => {
               >
                 <div
                   className={`${
-                    isFeatured ? 'aspect-[16/9]' : 'aspect-[4/3]'
-                  } overflow-hidden relative bg-[#09090B]`}
+                    isFeatured
+                      ? 'aspect-[16/9] max-h-[340px]'
+                      : 'aspect-[4/3] max-h-[280px]'
+                  } w-full overflow-hidden relative bg-[#09090B]`}
                 >
                   <SmartImage
                     src={item.src}
                     alt={item.alt}
                     className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.05] ${
-                      isCodOrGta ? 'object-[50%_18%]' : 'object-center'
+                      isCodOrGta
+                        ? 'object-[50%_18%]'
+                        : isDeskPortrait
+                        ? 'object-[50%_46%]'
+                        : 'object-center'
                     }`}
                     containerClassName="w-full h-full"
                   />

@@ -52,7 +52,7 @@ export function getNairobiOperatingStatus(now: Date = new Date()): NairobiStatus
   if (isOpen) {
     subText = `Closes today at 8:00 PM EAT`;
   } else if (currentMinutes < openMinutes) {
-    const opensAt = todayEntry.day === 'Sunday' ? '2:00 PM' : '9:00 AM';
+    const opensAt = todayEntry.day === 'Sunday' ? '2:00 PM' : '8:00 AM';
     subText = `Opens today at ${opensAt} EAT`;
   } else {
     // After 8 PM: find tomorrow's opening time
@@ -60,7 +60,7 @@ export function getNairobiOperatingStatus(now: Date = new Date()): NairobiStatus
     const tomorrow =
       BUSINESS_CONFIG.operatingHours.find((h) => h.dayIndex === tomorrowIndex) ??
       BUSINESS_CONFIG.operatingHours[0];
-    const tomorrowOpen = tomorrow.day === 'Sunday' ? '2:00 PM' : '9:00 AM';
+    const tomorrowOpen = tomorrow.day === 'Sunday' ? '2:00 PM' : '8:00 AM';
     subText = `Opens ${tomorrow.day} at ${tomorrowOpen} EAT`;
   }
 

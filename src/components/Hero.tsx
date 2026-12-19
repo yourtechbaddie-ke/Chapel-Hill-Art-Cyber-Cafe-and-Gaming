@@ -44,8 +44,8 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
 
       <ForgeAtmosphere variant="hero" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10 lg:pt-20 lg:pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-10 lg:pt-16 lg:pb-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Editorial Typographic Column */}
           <div className="lg:col-span-7 flex flex-col justify-between animate-forge-rise">
             <div>
@@ -65,7 +65,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
               </p>
 
               {/* Primary calls to action */}
-              <div className="mt-9 flex flex-wrap items-center gap-3.5">
+              <div className="mt-8 flex flex-wrap items-center gap-3.5">
                 <button
                   type="button"
                   onClick={() => onNavigate('services', 'gaming')}
@@ -95,10 +95,10 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
             </div>
 
             {/* Clean unboxed metadata ribbon */}
-            <div className="mt-10 pt-6 border-t border-[#2A2D37]/80 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-sm text-[#E4E4E7]/90 drop-shadow-[0_1px_10px_rgba(9,9,11,0.95)]">
+            <div className="mt-8 pt-5 border-t border-[#2A2D37]/80 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-sm text-[#E4E4E7]/90 drop-shadow-[0_1px_10px_rgba(9,9,11,0.95)]">
               <span className="text-[#7DD3FC] font-medium">{BUSINESS_CONFIG.tagline}</span>
               <span aria-hidden="true">·</span>
-              <span className="font-mono tabular-nums">Mon–Sat 9:00 AM – 8:00 PM</span>
+              <span className="font-mono tabular-nums">Mon–Sat 8:00 AM – 8:00 PM</span>
               <span aria-hidden="true">·</span>
               <span className="font-mono tabular-nums">Sun 2:00 PM – 8:00 PM</span>
             </div>
@@ -106,12 +106,12 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
 
           {/* Right Staggered Chamfered Photography Mosaic with Float, Conic Titanium Rim & Spotlight */}
           <div className="lg:col-span-5 flex flex-col gap-4 animate-forge-rise-delayed">
-            <div className="animate-float-slow flex-1 min-h-[300px] lg:min-h-[400px] chamfer-card luxury-conic-frame">
-              <SpotlightPanel className="w-full h-full chamfer-card overflow-hidden bg-[#111216] group ice-scan-line corner-brackets">
+            <div className="animate-float-slow h-[260px] sm:h-[300px] lg:h-[320px] chamfer-card luxury-conic-frame">
+              <SpotlightPanel className="relative w-full h-full chamfer-card overflow-hidden bg-[#111216] group ice-scan-line corner-brackets">
                 <SmartImage
                   src={BUSINESS_CONFIG.assets.heroDesk}
                   alt="Minimalist dark architectural workstation with ultrawide screen, studio monitors, and controller"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                  className="absolute inset-0 w-full h-full object-cover object-[50%_46%] transition-transform duration-700 group-hover:scale-[1.04]"
                   containerClassName="w-full h-full"
                   eager
                 />
@@ -119,7 +119,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
                   aria-hidden="true"
                   className="absolute inset-0 bg-gradient-to-t from-[#09090B]/95 via-[#09090B]/20 to-transparent"
                 />
-                <div className="z-10 absolute bottom-0 inset-x-0 px-5 py-4 sm:px-6 sm:py-5 bg-[#09090B]/75 backdrop-blur-md border-t border-[#7DD3FC]/20">
+                <div className="z-10 absolute bottom-0 inset-x-0 px-5 py-3.5 sm:px-6 sm:py-4 bg-[#09090B]/75 backdrop-blur-md border-t border-[#7DD3FC]/20">
                   <p className="text-xs font-mono text-[#7DD3FC] mb-1">
                     {BUSINESS_CONFIG.campaignHeadline}
                   </p>

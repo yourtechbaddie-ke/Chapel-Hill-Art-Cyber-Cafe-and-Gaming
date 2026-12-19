@@ -100,7 +100,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </div>
 
             <div className="pt-2 text-xs text-[#A1A1AA] font-mono tabular-nums space-y-1">
-              <p>Mon–Sat: 9:00 AM – 8:00 PM EAT</p>
+              <p>Mon–Sat: 8:00 AM – 8:00 PM EAT</p>
               <p>Sunday: 2:00 PM – 8:00 PM EAT</p>
             </div>
           </div>

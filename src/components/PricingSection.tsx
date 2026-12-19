@@ -28,7 +28,7 @@ export const PricingSection: React.FC = () => {
               Service, Gaming &amp; Refreshment Pricing
             </h1>
             <p className="mt-4 text-sm sm:text-base text-[#A1A1AA] max-w-2xl leading-relaxed">
-              Clear pricing in Kenyan Shillings (KES) across printing, photocopying, scanning, binding, lamination, CVs, type setting, internet browsing, eCitizen &amp; school applications, stationery, FC25–FC27, GTA V, Call of Duty, car driving simulations, Virtual Reality, and lounge refreshments.
+              Clear pricing in Kenyan Shillings (KES) across printing, photocopying, scanning, binding, lamination, passport photos, CVs, type setting, internet browsing, eCitizen &amp; school applications, stationery, FC25–FC27, GTA V, Call of Duty, car driving simulations, Virtual Reality, and lounge refreshments.
             </p>
           </div>
           <div className="lg:col-span-4 flex lg:justify-end">

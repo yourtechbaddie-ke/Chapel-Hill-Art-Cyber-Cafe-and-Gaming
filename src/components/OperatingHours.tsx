@@ -78,7 +78,7 @@ export const OperatingHours: React.FC<OperatingHoursProps> = ({ compact = false 
         <div className="space-y-2 text-sm text-[#E4E4E7]">
           <div className="flex items-center justify-between py-1">
             <span>Monday – Saturday</span>
-            <span className="font-mono tabular-nums text-[#7DD3FC]">9:00 AM – 8:00 PM</span>
+            <span className="font-mono tabular-nums text-[#7DD3FC]">8:00 AM – 8:00 PM</span>
           </div>
           <div className="flex items-center justify-between py-1">
             <span>Sunday</span>

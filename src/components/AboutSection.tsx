@@ -86,12 +86,12 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onNavigate }) => {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="animate-float-slow chamfer-card luxury-conic-frame h-64 sm:h-80">
+            <div className="animate-float-slow chamfer-card luxury-conic-frame h-56 sm:h-64 lg:h-72">
               <div className="chamfer-card overflow-hidden h-full bg-[#111216] ice-scan-line corner-brackets">
                 <SmartImage
                   src={BUSINESS_CONFIG.assets.heroDesk}
                   alt="Chapel Hill cyber workstation and gaming desk setup"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[50%_46%]"
                   containerClassName="w-full h-full"
                 />
               </div>

@@ -434,7 +434,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate }) => {
                   Open Seven Days a Week
                 </h3>
                 <p className="text-sm text-[#A1A1AA] leading-relaxed">
-                  Open 9:00 AM to 8:00 PM Monday–Saturday and 2:00 PM to 8:00 PM on Sundays in Katani, Machakos.
+                  Open 8:00 AM to 8:00 PM Monday–Saturday and 2:00 PM to 8:00 PM on Sundays in Katani, Machakos.
                 </p>
               </div>
             </RevealBlock>
@@ -471,17 +471,17 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate }) => {
                 type="button"
                 onClick={() => onNavigate('gallery')}
                 className={`group relative rounded-xl overflow-hidden border border-[#2A2D37] hover:border-[#7DD3FC]/70 hover:-translate-y-1 transition-all duration-300 bg-[#09090B] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7DD3FC] luxury-bezel ${
-                  idx === 0
-                    ? 'col-span-2 md:col-span-6 aspect-[16/10]'
-                    : idx === 1
-                    ? 'col-span-2 md:col-span-6 aspect-[16/10]'
-                    : 'col-span-1 md:col-span-4 aspect-[4/3]'
+                  idx === 0 || idx === 1
+                    ? 'col-span-2 md:col-span-6 h-56 sm:h-64'
+                    : 'col-span-1 md:col-span-4 aspect-[4/3] max-h-60'
                 }`}
               >
                 <SmartImage
                   src={item.src}
                   alt={item.alt}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 ${
+                    item.id === 'gal-desk-noir' ? 'object-[50%_46%]' : 'object-center'
+                  }`}
                   containerClassName="w-full h-full"
                 />
                 <div

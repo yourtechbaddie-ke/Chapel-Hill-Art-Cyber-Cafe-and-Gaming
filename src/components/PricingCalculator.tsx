@@ -38,6 +38,7 @@ const CALCULATOR_ITEMS: CalcCatalogItem[] = [
   { id: 'calc-binding', category: 'cyber', label: 'Document Binding', unitLabel: 'KES 100 / doc', priceMin: 100, priceMax: 100 },
   { id: 'calc-lam-id', category: 'cyber', label: 'Lamination — ID Card', unitLabel: 'KES 50 / card', priceMin: 50, priceMax: 50 },
   { id: 'calc-lam-a4', category: 'cyber', label: 'Lamination — A4 Page', unitLabel: 'KES 100 / page', priceMin: 100, priceMax: 100 },
+  { id: 'calc-passport-photo', category: 'cyber', label: 'Passport Photo', unitLabel: 'KES 50 / photo', priceMin: 50, priceMax: 50 },
   { id: 'calc-cv-basic', category: 'cyber', label: 'CV Creation — Basic', unitLabel: 'KES 100', priceMin: 100, priceMax: 100 },
   { id: 'calc-cv-std', category: 'cyber', label: 'CV Creation — Standard', unitLabel: 'KES 150', priceMin: 150, priceMax: 150 },
   { id: 'calc-browse', category: 'cyber', label: 'Internet Browsing (Mins)', unitLabel: 'KES 2 / min', priceMin: 2, priceMax: 2, step: 15 },
